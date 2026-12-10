@@ -33,6 +33,7 @@
 		"mute": "静音",
 		"unmute": "取消静音",
 		"log": "对话记录",
+		"notes": "笔记",
 		"autoplay": "自动推进",
 		"autoplayEnable": "开启自动推进",
 		"autoplayDisable": "关闭自动推进",
@@ -51,6 +52,7 @@
 		"start": "开始",
 		"clickToStart": "点击开始",
 		"continueTitle": "继续吗？",
+		"previously": "前情提要",
 		"resumeFrom": "从{checkpoint}继续？",
 		"checkpointNamed": "存档点“{name}”",
 		"lastCheckpoint": "您的上一个存档点",
@@ -62,6 +64,13 @@
 		"chosen": "您的选择：",
 		"answered": "您的回答：",
 		"playVoice": "播放语音"
+	},
+	"notes": {
+		"new": "新",
+		"empty": "暂无笔记"
+	},
+	"choice": {
+		"locked": "未解锁"
 	},
 	"input": {
 		"confirm": "确定"
@@ -86,7 +95,10 @@
 		"copyFailed": "复制失败"
 	},
 	"toast": {
-		"checkpointUnlocked": "已解锁存档点：{name}"
+		"checkpointUnlocked": "已解锁存档点：{name}",
+		"noteNew": "已解锁新笔记：{name}",
+		"notesNew": "已解锁新笔记：{name}",
+		"noteUpdated": "笔记已更新：{name}"
 	},
 	"share": {
 		"text": "我刚看完了“{chapter}”\n\n{url}"

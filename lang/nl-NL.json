@@ -33,6 +33,7 @@
 		"mute": "Geluid uitzetten",
 		"unmute": "Geluid aanzetten",
 		"log": "Geschiedenis",
+		"notes": "Notities",
 		"autoplay": "Automatisch afspelen",
 		"autoplayEnable": "Automatisch afspelen inschakelen",
 		"autoplayDisable": "Automatisch afspelen uitschakelen",
@@ -51,6 +52,7 @@
 		"start": "Start",
 		"clickToStart": "Klik om te beginnen",
 		"continueTitle": "Doorgaan?",
+		"previously": "Wat voorafging…",
 		"resumeFrom": "Hervatten vanaf {checkpoint}?",
 		"checkpointNamed": "het checkpoint \"{name}\"",
 		"lastCheckpoint": "je laatste checkpoint",
@@ -62,6 +64,13 @@
 		"chosen": "Jouw keuze:",
 		"answered": "Jouw antwoord:",
 		"playVoice": "Stem afspelen"
+	},
+	"notes": {
+		"new": "Nieuw",
+		"empty": "Nog geen notities"
+	},
+	"choice": {
+		"locked": "Vergrendeld"
 	},
 	"input": {
 		"confirm": "OK"
@@ -86,7 +95,10 @@
 		"copyFailed": "Kopiëren mislukt"
 	},
 	"toast": {
-		"checkpointUnlocked": "Checkpoint ontgrendeld: {name}"
+		"checkpointUnlocked": "Checkpoint ontgrendeld: {name}",
+		"noteNew": "Nieuwe notitie: {name}",
+		"notesNew": "Nieuwe notities: {name}",
+		"noteUpdated": "Notitie bijgewerkt: {name}"
 	},
 	"share": {
 		"text": "Ik heb zojuist “{chapter}” afgerond\n\n{url}"

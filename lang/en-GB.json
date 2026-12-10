@@ -33,6 +33,7 @@
 		"mute": "Mute",
 		"unmute": "Unmute",
 		"log": "Log",
+		"notes": "Notes",
 		"autoplay": "Autoplay",
 		"autoplayEnable": "Enable autoplay",
 		"autoplayDisable": "Disable autoplay",
@@ -51,6 +52,7 @@
 		"start": "Start",
 		"clickToStart": "Click to start",
 		"continueTitle": "Continue?",
+		"previously": "Previously…",
 		"resumeFrom": "Resume from {checkpoint}?",
 		"checkpointNamed": "checkpoint \"{name}\"",
 		"lastCheckpoint": "your last checkpoint",
@@ -62,6 +64,13 @@
 		"chosen": "You chose:",
 		"answered": "You answered:",
 		"playVoice": "Play voice"
+	},
+	"notes": {
+		"new": "New",
+		"empty": "No notes yet"
+	},
+	"choice": {
+		"locked": "Locked"
 	},
 	"input": {
 		"confirm": "OK"
@@ -86,7 +95,10 @@
 		"copyFailed": "Couldn't copy"
 	},
 	"toast": {
-		"checkpointUnlocked": "Checkpoint unlocked: {name}"
+		"checkpointUnlocked": "Checkpoint unlocked: {name}",
+		"noteNew": "New note: {name}",
+		"notesNew": "New notes: {name}",
+		"noteUpdated": "Note updated: {name}"
 	},
 	"share": {
 		"text": "I've just finished “{chapter}”\n\n{url}"

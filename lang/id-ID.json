@@ -33,6 +33,7 @@
 		"mute": "Bisukan",
 		"unmute": "Bunyikan",
 		"log": "Riwayat",
+		"notes": "Catatan",
 		"autoplay": "Maju otomatis",
 		"autoplayEnable": "Aktifkan maju otomatis",
 		"autoplayDisable": "Nonaktifkan maju otomatis",
@@ -51,6 +52,7 @@
 		"start": "Mulai",
 		"clickToStart": "Klik untuk mulai",
 		"continueTitle": "Lanjut?",
+		"previously": "Sebelumnya…",
 		"resumeFrom": "Lanjutkan dari {checkpoint}?",
 		"checkpointNamed": "titik simpan \"{name}\"",
 		"lastCheckpoint": "titik simpan terakhirmu",
@@ -62,6 +64,13 @@
 		"chosen": "Pilihanmu:",
 		"answered": "Jawabanmu:",
 		"playVoice": "Putar suara"
+	},
+	"notes": {
+		"new": "Baru",
+		"empty": "Belum ada catatan"
+	},
+	"choice": {
+		"locked": "Terkunci"
 	},
 	"input": {
 		"confirm": "OK"
@@ -86,7 +95,10 @@
 		"copyFailed": "Gagal menyalin"
 	},
 	"toast": {
-		"checkpointUnlocked": "Titik simpan baru: {name}"
+		"checkpointUnlocked": "Titik simpan baru: {name}",
+		"noteNew": "Catatan baru: {name}",
+		"notesNew": "Catatan baru: {name}",
+		"noteUpdated": "Catatan diperbarui: {name}"
 	},
 	"share": {
 		"text": "Aku baru saja menyelesaikan “{chapter}”\n\n{url}"

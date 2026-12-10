@@ -33,6 +33,7 @@
 		"mute": "Couper le son",
 		"unmute": "Réactiver le son",
 		"log": "Historique",
+		"notes": "Notes",
 		"autoplay": "Avance automatique",
 		"autoplayEnable": "Activer l'avance automatique",
 		"autoplayDisable": "Désactiver l'avance automatique",
@@ -51,6 +52,7 @@
 		"start": "Commencer",
 		"clickToStart": "Cliquez pour commencer",
 		"continueTitle": "Continuer ?",
+		"previously": "Précédemment…",
 		"resumeFrom": "Reprendre depuis {checkpoint} ?",
 		"checkpointNamed": "le point de sauvegarde « {name} »",
 		"lastCheckpoint": "votre dernier point de sauvegarde",
@@ -62,6 +64,13 @@
 		"chosen": "Votre choix :",
 		"answered": "Votre réponse :",
 		"playVoice": "Réécouter la réplique"
+	},
+	"notes": {
+		"new": "Nouvelle",
+		"empty": "Aucune note pour l'instant"
+	},
+	"choice": {
+		"locked": "Verrouillé"
 	},
 	"input": {
 		"confirm": "Valider"
@@ -86,7 +95,10 @@
 		"copyFailed": "Copie impossible"
 	},
 	"toast": {
-		"checkpointUnlocked": "Point de sauvegarde débloqué : {name}"
+		"checkpointUnlocked": "Point de sauvegarde débloqué : {name}",
+		"noteNew": "Nouvelle note : {name}",
+		"notesNew": "Nouvelles notes : {name}",
+		"noteUpdated": "Note mise à jour : {name}"
 	},
 	"share": {
 		"text": "Je viens de terminer « {chapter} »\n\n{url}"

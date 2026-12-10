@@ -33,6 +33,7 @@
 		"mute": "Отключить звук",
 		"unmute": "Включить звук",
 		"log": "История",
+		"notes": "Заметки",
 		"autoplay": "Авточтение",
 		"autoplayEnable": "Включить авточтение",
 		"autoplayDisable": "Выключить авточтение",
@@ -51,6 +52,7 @@
 		"start": "Начать",
 		"clickToStart": "Нажмите, чтобы начать",
 		"continueTitle": "Продолжить?",
+		"previously": "Ранее…",
 		"resumeFrom": "Продолжить с {checkpoint}?",
 		"checkpointNamed": "контрольной точки «{name}»",
 		"lastCheckpoint": "вашей последней контрольной точки",
@@ -62,6 +64,13 @@
 		"chosen": "Ваш выбор:",
 		"answered": "Ваш ответ:",
 		"playVoice": "Прослушать реплику"
+	},
+	"notes": {
+		"new": "Новая",
+		"empty": "Заметок пока нет"
+	},
+	"choice": {
+		"locked": "Недоступно"
 	},
 	"input": {
 		"confirm": "Готово"
@@ -86,7 +95,10 @@
 		"copyFailed": "Не удалось скопировать"
 	},
 	"toast": {
-		"checkpointUnlocked": "Контрольная точка разблокирована: {name}"
+		"checkpointUnlocked": "Контрольная точка разблокирована: {name}",
+		"noteNew": "Новая заметка: {name}",
+		"notesNew": "Новые заметки: {name}",
+		"noteUpdated": "Заметка обновлена: {name}"
 	},
 	"share": {
 		"text": "Глава «{chapter}» пройдена!\n\n{url}"

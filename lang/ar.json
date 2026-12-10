@@ -33,6 +33,7 @@
 		"mute": "كتم الصوت",
 		"unmute": "إلغاء كتم الصوت",
 		"log": "السجل",
+		"notes": "الملاحظات",
 		"autoplay": "التشغيل التلقائي",
 		"autoplayEnable": "تفعيل التشغيل التلقائي",
 		"autoplayDisable": "تعطيل التشغيل التلقائي",
@@ -51,6 +52,7 @@
 		"start": "ابدأ",
 		"clickToStart": "انقر للبدء",
 		"continueTitle": "هل تريد المتابعة؟",
+		"previously": "سابقًا…",
 		"resumeFrom": "هل تريد المتابعة من {checkpoint}؟",
 		"checkpointNamed": "نقطة الحفظ \"{name}\"",
 		"lastCheckpoint": "آخر نقطة حفظ لك",
@@ -62,6 +64,13 @@
 		"chosen": "اختيارك:",
 		"answered": "إجابتك:",
 		"playVoice": "تشغيل الصوت"
+	},
+	"notes": {
+		"new": "جديدة",
+		"empty": "لا توجد ملاحظات بعد"
+	},
+	"choice": {
+		"locked": "مقفل"
 	},
 	"input": {
 		"confirm": "تأكيد"
@@ -86,7 +95,10 @@
 		"copyFailed": "تعذّر النسخ"
 	},
 	"toast": {
-		"checkpointUnlocked": "تم فتح نقطة حفظ: {name}"
+		"checkpointUnlocked": "تم فتح نقطة حفظ: {name}",
+		"noteNew": "ملاحظة جديدة: {name}",
+		"notesNew": "ملاحظات جديدة: {name}",
+		"noteUpdated": "تم تحديث الملاحظة: {name}"
 	},
 	"share": {
 		"text": "لقد أنهيت للتو قراءة الفصل “{chapter}”\n\n{url}"
