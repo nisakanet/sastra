@@ -93,7 +93,3 @@ Two things are **not** covered by the GPL, and [`ASSETS-LICENSE.txt`](ASSETS-LIC
 The placeholder avatar and backgrounds in the template are free to use.
 
 Sastra™ and the Sastra logo are trademarks of Ken "Krysion" Nisaka.
-
----
-
-Made by [Krysion](https://www.krysion.com).
