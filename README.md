@@ -6,7 +6,7 @@
     <a href="https://www.sastra.dev">Website</a> •
     <a href="https://www.sastra.dev/docs/">Documentation</a> •
     <a href="https://www.sastra.dev/download">Download</a> •
-    <a href="https://github.com/MrKrysion/Sastra/releases">Releases</a> •
+    <a href="https://github.com/nisakanet/sastra/releases">Releases</a> •
     <a href="https://www.sastra.dev/extras">Extras</a>
   </p>
 </div>
@@ -29,7 +29,7 @@ Sastra™ is a visual novel engine that runs in the browser. The whole engine is
 
 ## Quick start
 
-1. **[Download the latest release](https://github.com/MrKrysion/Sastra/releases/latest)** (`Sastra-Template-<version>.zip`) and unzip it. It holds the engine and a small sample project.
+1. **[Download the latest release](https://github.com/nisakanet/sastra/releases/latest)** (`Sastra-Template-<version>.zip`) and unzip it. It holds the engine and a small sample project.
 2. Serve the folder over `http://`. The easiest way is the **Live Server** extension for VS Code: open `index.html` and click *Go Live*. Or, from a terminal in the folder:
    ```
    python -m http.server 8000
@@ -74,12 +74,12 @@ Everything is at **[sastra.dev/docs](https://www.sastra.dev/docs/)**, written fo
 
 ## Extras
 
-- **[Sastra Compressor](https://github.com/MrKrysion/Sastra-Compressor)**: a Windows app that compresses your images, audio, and video for the web.
+- **[Sastra Compressor](https://github.com/nisakanet/sastra-compressor)**: a Windows app that compresses your images, audio, and video for the web.
 - **[Plugins, the PWA starter kit, and language packs](https://www.sastra.dev/extras)**.
 
 ## Reporting problems
 
-Found a bug or have an idea? [Open an issue](https://github.com/MrKrysion/Sastra/issues/new/choose). See [CONTRIBUTING.md](.github/CONTRIBUTING.md) before sending code.
+Found a bug or have an idea? [Open an issue](https://github.com/nisakanet/sastra/issues/new/choose). See [CONTRIBUTING.md](.github/CONTRIBUTING.md) before sending code.
 
 ## Licence
 

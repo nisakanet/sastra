@@ -4,7 +4,7 @@ Thanks for your interest. Sastra™ is a small project with one maintainer, and 
 
 ## Bugs and ideas: open an issue
 
-The best way to help is an [issue](https://github.com/MrKrysion/Sastra/issues/new/choose).
+The best way to help is an [issue](https://github.com/nisakanet/sastra/issues/new/choose).
 
 - **Bug report:** include the engine version (hover the "Made with Sastra" mark in the game, or check `<meta name="app-version">` at the top of `index.html`), your browser, and the smallest chapter file that reproduces it.
 - **Feature request:** describe what you're trying to write and why the current events don't cover it. A YAML sketch of how you'd like it to look helps a lot.
